@@ -1,0 +1,66 @@
+[
+  {
+    "query": "What is Python programming language used for?",
+    "expected_id": "python-001"
+  },
+  {
+    "query": "What framework do we use to build neural networks?",
+    "expected_id": "pytorch-001"
+  },
+  {
+    "query": "How we use pre-trained Transformer models for natural language processing?",
+    "expected_id": "transformers-001"
+  },
+  {
+    "query": "What are dense vector representations that capture semantic meaning?",
+    "expected_id": "embeddings-001"
+  },
+  {
+    "query": "What is semantic search?",
+    "expected_id": "semantic-search-001"
+  },
+  {
+    "query": "Explain Retrieval-Augmented Generation (RAG).",
+    "expected_id": "rag-001"
+  },
+  {
+    "query": "What does FastAPI do?",
+    "expected_id": "fastapi-001"
+  },
+  {
+    "query": "How to containerise applications?",
+    "expected_id": "docker-001"
+  },
+  {
+    "query": "Any relational database with JSON support?",
+    "expected_id": "postgresql-001"
+  },
+  {
+    "query": "AI infrastructure for storage and machine learning.",
+    "expected_id": "aws-001"
+  },
+  {
+    "query": "Any version control system for source code?",
+    "expected_id": "git-001"
+  },
+  {
+    "query": "Python testing framework.",
+    "expected_id": "pytest-001"
+  },
+  {
+    "query": "What are REST APIs?",
+    "expected_id": "rest-apis-001"
+  },
+  {
+    "query": "Database specialized for high-dimensional vector similarity search.",
+    "expected_id": "vector-databases-001"
+  },
+  {
+    "query": "LLM APIs for prompts embeddings and text generation.",
+    "expected_id": "llm-apis-001"
+  },
+  {
+    "query": "How LLMs can call external functions or tools?",
+    "expected_id": "tool-calling-001"
+  }
+]

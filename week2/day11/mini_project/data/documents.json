@@ -1,0 +1,98 @@
+[
+  {
+    "id": "python-001",
+    "title": "Python",
+    "text": "Python is a high-level, interpreted programming language known for its readability, extensive standard library, and wide use in data science, web development, and AI.",
+    "category": "programming"
+  },
+  {
+    "id": "pytorch-001",
+    "title": "PyTorch",
+    "text": "PyTorch is an open-source deep learning framework developed by Meta that provides dynamic computational graphs, GPU acceleration, and a rich ecosystem for building neural networks.",
+    "category": "ml-framework"
+  },
+  {
+    "id": "transformers-001",
+    "title": "Transformers",
+    "text": "Transformers is a popular open-source library by Hugging Face that provides pre-trained models and tools for natural language processing tasks based on the Transformer architecture.",
+    "category": "nlp"
+  },
+  {
+    "id": "embeddings-001",
+    "title": "Embeddings",
+    "text": "Embeddings are dense vector representations of data (text, images, etc.) that capture semantic meaning, enabling similarity comparisons in machine learning models.",
+    "category": "ml-concept"
+  },
+  {
+    "id": "semantic-search-001",
+    "title": "Semantic Search",
+    "text": "Semantic search retrieves information based on meaning rather than exact keyword matches, typically using vector embeddings and similarity metrics.",
+    "category": "search"
+  },
+  {
+    "id": "rag-001",
+    "title": "RAG",
+    "text": "Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with large language models to generate more accurate and grounded responses using external knowledge.",
+    "category": "ai-architecture"
+  },
+  {
+    "id": "fastapi-001",
+    "title": "FastAPI",
+    "text": "FastAPI is a modern, high-performance Python web framework for building APIs with automatic OpenAPI documentation, type hints, and async support.",
+    "category": "backend"
+  },
+  {
+    "id": "docker-001",
+    "title": "Docker",
+    "text": "Docker is a platform for developing, shipping, and running applications in lightweight, portable containers that package code and dependencies together.",
+    "category": "devops"
+  },
+  {
+    "id": "postgresql-001",
+    "title": "PostgreSQL",
+    "text": "PostgreSQL is a powerful, open-source relational database management system known for its reliability, extensibility, and advanced features including full-text search and JSON support.",
+    "category": "database"
+  },
+  {
+    "id": "aws-001",
+    "title": "AWS",
+    "text": "Amazon Web Services (AWS) is a comprehensive cloud computing platform offering infrastructure, storage, compute, machine learning, and many other services.",
+    "category": "cloud"
+  },
+  {
+    "id": "git-001",
+    "title": "Git",
+    "text": "Git is a distributed version control system that tracks changes in source code, enabling collaboration, branching, and history management for software projects.",
+    "category": "devtools"
+  },
+  {
+    "id": "pytest-001",
+    "title": "pytest",
+    "text": "pytest is a popular Python testing framework that supports simple unit tests, fixtures, parametrization, and plugins for comprehensive test suites.",
+    "category": "testing"
+  },
+  {
+    "id": "rest-apis-001",
+    "title": "REST APIs",
+    "text": "REST APIs are web services that follow Representational State Transfer principles, using standard HTTP methods to perform operations on resources identified by URLs.",
+    "category": "api"
+  },
+  {
+    "id": "vector-databases-001",
+    "title": "Vector Databases",
+    "text": "Vector databases are specialized systems designed to store, index, and query high-dimensional vector embeddings efficiently for similarity search applications.",
+    "category": "database"
+  },
+  {
+    "id": "llm-apis-001",
+    "title": "LLM APIs",
+    "text": "LLM APIs provide programmatic access to large language models, allowing developers to send prompts and receive generated text, embeddings, or other outputs.",
+    "category": "ai-service"
+  },
+  {
+    "id": "tool-calling-001",
+    "title": "Tool Calling",
+    "text": "Tool calling (or function calling) enables large language models to invoke external tools or functions by generating structured calls, extending their capabilities beyond pure text generation.",
+    "category": "ai-feature"
+  }
+]
